@@ -5,20 +5,20 @@
 class Briefbase < Formula
   desc "CLI briefbase"
   homepage "https://github.com/doromones/briefbase-releases"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/doromones/briefbase-releases/releases/download/v0.1.0/briefbase_0.1.0_darwin_amd64.tar.gz"
-      sha256 "7592d95d52d7ff732fe5bb354ae0323a6cb509c38e6b2ab2211de9860a8c3f2b"
+      url "https://github.com/doromones/briefbase-releases/releases/download/v0.1.1/briefbase_0.1.1_darwin_amd64.tar.gz"
+      sha256 "776fa26ccd8b07151623dc191608f967af72179260a326b077c4740ccab43fef"
 
       define_method(:install) do
         bin.install "briefbase"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/doromones/briefbase-releases/releases/download/v0.1.0/briefbase_0.1.0_darwin_arm64.tar.gz"
-      sha256 "baff31f13348be2439f2838f4d53f56096098fff80da06217013549545d89e26"
+      url "https://github.com/doromones/briefbase-releases/releases/download/v0.1.1/briefbase_0.1.1_darwin_arm64.tar.gz"
+      sha256 "e2cc7d5186932290bd9d61de0795b8fea8fed8effa83c78b0d0cded46fcc3779"
 
       define_method(:install) do
         bin.install "briefbase"
@@ -28,15 +28,15 @@ class Briefbase < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/doromones/briefbase-releases/releases/download/v0.1.0/briefbase_0.1.0_linux_amd64.tar.gz"
-      sha256 "760ce6cc192aae345a892b817b7b40335e5586f299eea10011182fdf1ca2483b"
+      url "https://github.com/doromones/briefbase-releases/releases/download/v0.1.1/briefbase_0.1.1_linux_amd64.tar.gz"
+      sha256 "ca77347042955a318d0c0a910d456321b2a61b20fb85817ba95e8c0418216bce"
       define_method(:install) do
         bin.install "briefbase"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/doromones/briefbase-releases/releases/download/v0.1.0/briefbase_0.1.0_linux_arm64.tar.gz"
-      sha256 "346e68891c90b6c26f9d5fbd6de69c34e18d7f4c80e511228edd0c163c0074fc"
+      url "https://github.com/doromones/briefbase-releases/releases/download/v0.1.1/briefbase_0.1.1_linux_arm64.tar.gz"
+      sha256 "e964e626b1282c8641c3c93481bf23e3f7959b18dbfe53908ee37ff7f397c5de"
       define_method(:install) do
         bin.install "briefbase"
       end
